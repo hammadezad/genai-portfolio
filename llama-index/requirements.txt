@@ -1,4 +1,0 @@
-llama-index
-python-dotenv
-html2text
-openai
